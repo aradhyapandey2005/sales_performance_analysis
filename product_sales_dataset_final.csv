@@ -1,0 +1,21 @@
+Date,Product_Name,Product_Category,Quantity,Unit_Price,Sales,Customer_Segment
+2025-01-01,Laptop,Electronics,2,45000,90000,Corporate
+2025-01-02,Mouse,Electronics,10,500,5000,Individual
+2025-01-03,Keyboard,Electronics,5,1500,7500,Corporate
+2025-01-04,Desk,Furniture,3,8000,24000,Individual
+2025-01-05,Chair,Furniture,8,5000,40000,Corporate
+2025-01-06,Monitor,Electronics,4,25000,100000,Individual
+2025-01-07,Table,Furniture,2,12000,24000,Corporate
+2025-01-08,Pen,Stationery,50,20,1000,Individual
+2025-01-09,Notebook,Stationery,30,100,3000,Corporate
+2025-01-10,Headphones,Electronics,6,3000,18000,Individual
+2025-01-11,Sofa,Furniture,1,45000,45000,Corporate
+2025-01-12,Printer,Electronics,3,12000,36000,Individual
+2025-01-13,Pencil,Stationery,100,10,1000,Corporate
+2025-01-14,Bookshelf,Furniture,2,15000,30000,Individual
+2025-01-15,Webcam,Electronics,5,2000,10000,Corporate
+2025-01-16,Stapler,Stationery,20,150,3000,Individual
+2025-01-17,Cabinet,Furniture,1,25000,25000,Corporate
+2025-01-18,USB Drive,Electronics,15,800,12000,Individual
+2025-01-19,Folder,Stationery,40,50,2000,Corporate
+2025-01-20,Office Chair,Furniture,4,12000,48000,Individual
